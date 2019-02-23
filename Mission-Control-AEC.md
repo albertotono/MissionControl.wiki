@@ -1,0 +1,2 @@
+Welcome to the MissionControl AEC wiki!
+This project has been developed during the AEC Hackathon and allowed to query multiple Revit Project and priorities the QAQC of the model but also thanks to Design Automation for Revit (DA4R), Revit.io is possible to perform tasks directly in a BIM environment automatically. This opens the door of several applications and it wants to be a POC for endless solutions and automation.
